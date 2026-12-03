@@ -1,0 +1,10 @@
+{
+  "description": "Acompaña y orienta a mujeres en situación de riesgo con apoyo conversacional, gestión de evidencias, recursos de ayuda y herramientas de emergencia.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
